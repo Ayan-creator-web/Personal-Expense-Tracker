@@ -1,0 +1,335 @@
+expense_id,date,month,weekday,year,month_num,category,subcategory,amount,payment_method,description,tag,is_recurring,is_weekend,profile,budget_limit
+EXP00001,2024-01-01,January 2024,Monday,2024,1,Entertainment,Netflix,36.75,UPI,Netflix – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00002,2024-01-01,January 2024,Monday,2024,1,Food & Mess,Local Dhaba,107.67,Cash,Local Dhaba – Food & Mess,Essential,False,False,Student,2400.0
+EXP00003,2024-01-02,January 2024,Tuesday,2024,1,Food & Mess,Mess,193.92,UPI,Mess – Food & Mess,Essential,False,False,Student,2400.0
+EXP00004,2024-01-05,January 2024,Friday,2024,1,Food & Mess,Tea Stall,242.55,UPI,Tea Stall – Food & Mess,Essential,False,False,Student,2400.0
+EXP00005,2024-01-05,January 2024,Friday,2024,1,Entertainment,Gaming,177.13,UPI,Gaming – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00006,2024-01-05,January 2024,Friday,2024,1,Food & Mess,Mess,314.71,Cash,Mess – Food & Mess,Essential,False,False,Student,2400.0
+EXP00007,2024-01-06,January 2024,Saturday,2024,1,Shopping,D-Mart,236.05,Debit Card,D-Mart – Shopping,Non-Essential,False,True,Student,800.0
+EXP00008,2024-01-06,January 2024,Saturday,2024,1,Food & Mess,Zomato,227.05,UPI,Zomato – Food & Mess,Essential,False,True,Student,2400.0
+EXP00009,2024-01-12,January 2024,Friday,2024,1,Education,Library Fine,779.84,UPI,Library Fine – Education,Essential,False,False,Student,1200.0
+EXP00010,2024-01-14,January 2024,Sunday,2024,1,Food & Mess,Mess,363.15,UPI,Mess – Food & Mess,Essential,False,True,Student,2400.0
+EXP00011,2024-01-15,January 2024,Monday,2024,1,Shopping,D-Mart,70.62,UPI,D-Mart – Shopping,Non-Essential,False,False,Student,800.0
+EXP00012,2024-01-16,January 2024,Tuesday,2024,1,Miscellaneous,Post Office,173.96,Debit Card,Post Office – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00013,2024-01-18,January 2024,Thursday,2024,1,Food & Mess,Zomato,251.63,UPI,Zomato – Food & Mess,Essential,False,False,Student,2400.0
+EXP00014,2024-01-20,January 2024,Saturday,2024,1,Transport,Metro,194.17,Cash,Metro – Transport,Essential,False,True,Student,960.0
+EXP00015,2024-01-20,January 2024,Saturday,2024,1,Entertainment,BookMyShow,106.06,UPI,BookMyShow – Entertainment,Non-Essential,False,True,Student,640.0
+EXP00016,2024-01-20,January 2024,Saturday,2024,1,Food & Mess,Zomato,453.64,UPI,Zomato – Food & Mess,Essential,False,True,Student,2400.0
+EXP00017,2024-01-24,January 2024,Wednesday,2024,1,Food & Mess,Zomato,88.67,UPI,Zomato – Food & Mess,Essential,False,False,Student,2400.0
+EXP00018,2024-01-25,January 2024,Thursday,2024,1,Food & Mess,Tea Stall,326.55,UPI,Tea Stall – Food & Mess,Essential,False,False,Student,2400.0
+EXP00019,2024-01-26,January 2024,Friday,2024,1,Transport,Uber,137.98,UPI,Uber – Transport,Essential,False,False,Student,960.0
+EXP00020,2024-01-27,January 2024,Saturday,2024,1,Food & Mess,Tea Stall,164.54,UPI,Tea Stall – Food & Mess,Essential,False,True,Student,2400.0
+EXP00021,2024-01-29,January 2024,Monday,2024,1,Food & Mess,Tea Stall,135.05,Cash,Tea Stall – Food & Mess,Essential,False,False,Student,2400.0
+EXP00022,2024-01-29,January 2024,Monday,2024,1,Shopping,Flipkart,336.37,Cash,Flipkart – Shopping,Non-Essential,False,False,Student,800.0
+EXP00023,2024-01-29,January 2024,Monday,2024,1,Education,Amazon Books,990.13,UPI,Amazon Books – Education,Essential,False,False,Student,1200.0
+EXP00024,2024-01-29,January 2024,Monday,2024,1,Entertainment,Netflix,321.41,UPI,Netflix – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00025,2024-01-29,January 2024,Monday,2024,1,Education,Udemy,131.11,UPI,Udemy – Education,Essential,False,False,Student,1200.0
+EXP00026,2024-01-29,January 2024,Monday,2024,1,Health & Medical,Yoga Class,220.05,UPI,Yoga Class – Health & Medical,Essential,False,False,Student,400.0
+EXP00027,2024-02-02,February 2024,Friday,2024,2,Food & Mess,College Canteen,215.16,UPI,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00028,2024-02-03,February 2024,Saturday,2024,2,Personal Care,BigBazaar,148.69,Cash,BigBazaar – Personal Care,Non-Essential,False,True,Student,400.0
+EXP00029,2024-02-05,February 2024,Monday,2024,2,Transport,Auto,49.08,Debit Card,Auto – Transport,Essential,False,False,Student,960.0
+EXP00030,2024-02-06,February 2024,Tuesday,2024,2,Personal Care,Salon,169.79,UPI,Salon – Personal Care,Non-Essential,False,False,Student,400.0
+EXP00031,2024-02-07,February 2024,Wednesday,2024,2,Miscellaneous,Printing,178.17,Cash,Printing – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00032,2024-02-07,February 2024,Wednesday,2024,2,Food & Mess,College Canteen,145.04,UPI,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00033,2024-02-09,February 2024,Friday,2024,2,Food & Mess,Mess,315.56,UPI,Mess – Food & Mess,Essential,False,False,Student,2400.0
+EXP00034,2024-02-09,February 2024,Friday,2024,2,Food & Mess,Local Dhaba,211.22,UPI,Local Dhaba – Food & Mess,Essential,False,False,Student,2400.0
+EXP00035,2024-02-09,February 2024,Friday,2024,2,Health & Medical,Apollo Clinic,94.94,UPI,Apollo Clinic – Health & Medical,Essential,False,False,Student,400.0
+EXP00036,2024-02-11,February 2024,Sunday,2024,2,Miscellaneous,Post Office,214.58,Cash,Post Office – Miscellaneous,Non-Essential,False,True,Student,640.0
+EXP00037,2024-02-12,February 2024,Monday,2024,2,Miscellaneous,Post Office,136.98,UPI,Post Office – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00038,2024-02-12,February 2024,Monday,2024,2,Food & Mess,Local Dhaba,140.67,UPI,Local Dhaba – Food & Mess,Essential,False,False,Student,2400.0
+EXP00039,2024-02-16,February 2024,Friday,2024,2,Food & Mess,College Canteen,324.46,Debit Card,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00040,2024-02-16,February 2024,Friday,2024,2,Education,Amazon Books,491.33,UPI,Amazon Books – Education,Essential,False,False,Student,1200.0
+EXP00041,2024-02-16,February 2024,Friday,2024,2,Education,Library Fine,258.86,UPI,Library Fine – Education,Essential,False,False,Student,1200.0
+EXP00042,2024-02-18,February 2024,Sunday,2024,2,Food & Mess,Swiggy,441.82,UPI,Swiggy – Food & Mess,Essential,False,True,Student,2400.0
+EXP00043,2024-02-19,February 2024,Monday,2024,2,Education,Amazon Books,367.68,UPI,Amazon Books – Education,Essential,False,False,Student,1200.0
+EXP00044,2024-02-19,February 2024,Monday,2024,2,Shopping,Reliance Fresh,492.87,UPI,Reliance Fresh – Shopping,Non-Essential,False,False,Student,800.0
+EXP00045,2024-02-20,February 2024,Tuesday,2024,2,Shopping,Amazon,410.27,UPI,Amazon – Shopping,Non-Essential,False,False,Student,800.0
+EXP00046,2024-02-23,February 2024,Friday,2024,2,Food & Mess,Zomato,201.13,UPI,Zomato – Food & Mess,Essential,False,False,Student,2400.0
+EXP00047,2024-02-24,February 2024,Saturday,2024,2,Education,Library Fine,797.73,Cash,Library Fine – Education,Essential,False,True,Student,1200.0
+EXP00048,2024-02-24,February 2024,Saturday,2024,2,Food & Mess,College Canteen,337.06,UPI,College Canteen – Food & Mess,Essential,False,True,Student,2400.0
+EXP00049,2024-02-25,February 2024,Sunday,2024,2,Miscellaneous,Friend Transfer,201.54,UPI,Friend Transfer – Miscellaneous,Non-Essential,False,True,Student,640.0
+EXP00050,2024-03-01,March 2024,Friday,2024,3,Food & Mess,Local Dhaba,160.11,Debit Card,Local Dhaba – Food & Mess,Essential,False,False,Student,2400.0
+EXP00051,2024-03-01,March 2024,Friday,2024,3,Shopping,Reliance Fresh,378.73,Cash,Reliance Fresh – Shopping,Non-Essential,False,False,Student,800.0
+EXP00052,2024-03-01,March 2024,Friday,2024,3,Subscriptions,Hotstar,173.7,UPI,Hotstar – Subscriptions,Non-Essential,True,False,Student,560.0
+EXP00053,2024-03-01,March 2024,Friday,2024,3,Food & Mess,Swiggy,291.7,UPI,Swiggy – Food & Mess,Essential,False,False,Student,2400.0
+EXP00054,2024-03-03,March 2024,Sunday,2024,3,Shopping,Reliance Fresh,94.89,UPI,Reliance Fresh – Shopping,Non-Essential,False,True,Student,800.0
+EXP00055,2024-03-03,March 2024,Sunday,2024,3,Education,Amazon Books,801.92,Debit Card,Amazon Books – Education,Essential,False,True,Student,1200.0
+EXP00056,2024-03-06,March 2024,Wednesday,2024,3,Education,Amazon Books,484.19,UPI,Amazon Books – Education,Essential,False,False,Student,1200.0
+EXP00057,2024-03-06,March 2024,Wednesday,2024,3,Transport,Ola,125.06,UPI,Ola – Transport,Essential,False,False,Student,960.0
+EXP00058,2024-03-08,March 2024,Friday,2024,3,Food & Mess,Swiggy,273.37,UPI,Swiggy – Food & Mess,Essential,False,False,Student,2400.0
+EXP00059,2024-03-11,March 2024,Monday,2024,3,Food & Mess,College Canteen,254.29,UPI,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00060,2024-03-13,March 2024,Wednesday,2024,3,Food & Mess,College Canteen,247.71,UPI,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00061,2024-03-13,March 2024,Wednesday,2024,3,Food & Mess,Zomato,137.55,UPI,Zomato – Food & Mess,Essential,False,False,Student,2400.0
+EXP00062,2024-03-14,March 2024,Thursday,2024,3,Education,Library Fine,457.41,UPI,Library Fine – Education,Essential,False,False,Student,1200.0
+EXP00063,2024-03-14,March 2024,Thursday,2024,3,Personal Care,BigBazaar,225.85,UPI,BigBazaar – Personal Care,Non-Essential,False,False,Student,400.0
+EXP00064,2024-03-15,March 2024,Friday,2024,3,Food & Mess,Tea Stall,300.62,UPI,Tea Stall – Food & Mess,Essential,False,False,Student,2400.0
+EXP00065,2024-03-18,March 2024,Monday,2024,3,Food & Mess,College Canteen,317.09,UPI,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00066,2024-03-21,March 2024,Thursday,2024,3,Shopping,Amazon,119.95,UPI,Amazon – Shopping,Non-Essential,False,False,Student,800.0
+EXP00067,2024-03-23,March 2024,Saturday,2024,3,Shopping,Reliance Fresh,191.71,UPI,Reliance Fresh – Shopping,Non-Essential,False,True,Student,800.0
+EXP00068,2024-03-23,March 2024,Saturday,2024,3,Food & Mess,Zomato,364.33,Cash,Zomato – Food & Mess,Essential,False,True,Student,2400.0
+EXP00069,2024-03-24,March 2024,Sunday,2024,3,Food & Mess,Mess,195.96,Debit Card,Mess – Food & Mess,Essential,False,True,Student,2400.0
+EXP00070,2024-03-24,March 2024,Sunday,2024,3,Shopping,Flipkart,379.11,UPI,Flipkart – Shopping,Non-Essential,False,True,Student,800.0
+EXP00071,2024-03-25,March 2024,Monday,2024,3,Miscellaneous,ATM Withdrawal,144.38,UPI,ATM Withdrawal – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00072,2024-03-26,March 2024,Tuesday,2024,3,Food & Mess,College Canteen,114.41,UPI,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00073,2024-03-28,March 2024,Thursday,2024,3,Personal Care,Myntra,105.81,UPI,Myntra – Personal Care,Non-Essential,False,False,Student,400.0
+EXP00074,2024-03-31,March 2024,Sunday,2024,3,Miscellaneous,Friend Transfer,261.33,UPI,Friend Transfer – Miscellaneous,Non-Essential,False,True,Student,640.0
+EXP00075,2024-03-31,March 2024,Sunday,2024,3,Personal Care,BigBazaar,89.41,Debit Card,BigBazaar – Personal Care,Non-Essential,False,True,Student,400.0
+EXP00076,2024-04-01,April 2024,Monday,2024,4,Food & Mess,College Canteen,292.59,UPI,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00077,2024-04-04,April 2024,Thursday,2024,4,Transport,Metro,163.16,UPI,Metro – Transport,Essential,False,False,Student,960.0
+EXP00078,2024-04-05,April 2024,Friday,2024,4,Shopping,Flipkart,229.31,UPI,Flipkart – Shopping,Non-Essential,False,False,Student,800.0
+EXP00079,2024-04-06,April 2024,Saturday,2024,4,Miscellaneous,Printing,95.29,UPI,Printing – Miscellaneous,Non-Essential,False,True,Student,640.0
+EXP00080,2024-04-06,April 2024,Saturday,2024,4,Miscellaneous,Printing,60.66,UPI,Printing – Miscellaneous,Non-Essential,False,True,Student,640.0
+EXP00081,2024-04-07,April 2024,Sunday,2024,4,Food & Mess,Swiggy,298.51,Cash,Swiggy – Food & Mess,Essential,False,True,Student,2400.0
+EXP00082,2024-04-07,April 2024,Sunday,2024,4,Entertainment,Spotify,210.79,UPI,Spotify – Entertainment,Non-Essential,False,True,Student,640.0
+EXP00083,2024-04-08,April 2024,Monday,2024,4,Food & Mess,Local Dhaba,197.74,UPI,Local Dhaba – Food & Mess,Essential,False,False,Student,2400.0
+EXP00084,2024-04-10,April 2024,Wednesday,2024,4,Entertainment,Spotify,209.11,UPI,Spotify – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00085,2024-04-10,April 2024,Wednesday,2024,4,Shopping,Amazon,473.12,Cash,Amazon – Shopping,Non-Essential,False,False,Student,800.0
+EXP00086,2024-04-10,April 2024,Wednesday,2024,4,Transport,Ola,32.6,Cash,Ola – Transport,Essential,False,False,Student,960.0
+EXP00087,2024-04-11,April 2024,Thursday,2024,4,Education,Coursera,550.17,UPI,Coursera – Education,Essential,False,False,Student,1200.0
+EXP00088,2024-04-12,April 2024,Friday,2024,4,Education,Stationery Shop,193.88,Cash,Stationery Shop – Education,Essential,False,False,Student,1200.0
+EXP00089,2024-04-12,April 2024,Friday,2024,4,Shopping,D-Mart,456.26,Cash,D-Mart – Shopping,Non-Essential,False,False,Student,800.0
+EXP00090,2024-04-12,April 2024,Friday,2024,4,Transport,Bus,170.07,UPI,Bus – Transport,Essential,False,False,Student,960.0
+EXP00091,2024-04-12,April 2024,Friday,2024,4,Education,Stationery Shop,484.99,Cash,Stationery Shop – Education,Essential,False,False,Student,1200.0
+EXP00092,2024-04-14,April 2024,Sunday,2024,4,Education,Udemy,726.22,Cash,Udemy – Education,Essential,False,True,Student,1200.0
+EXP00093,2024-04-14,April 2024,Sunday,2024,4,Shopping,Flipkart,242.66,Cash,Flipkart – Shopping,Non-Essential,False,True,Student,800.0
+EXP00094,2024-04-18,April 2024,Thursday,2024,4,Food & Mess,College Canteen,345.66,Cash,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00095,2024-04-18,April 2024,Thursday,2024,4,Shopping,Flipkart,151.09,UPI,Flipkart – Shopping,Non-Essential,False,False,Student,800.0
+EXP00096,2024-04-20,April 2024,Saturday,2024,4,Education,Stationery Shop,950.61,Cash,Stationery Shop – Education,Essential,False,True,Student,1200.0
+EXP00097,2024-04-22,April 2024,Monday,2024,4,Education,Amazon Books,232.99,Cash,Amazon Books – Education,Essential,False,False,Student,1200.0
+EXP00098,2024-04-22,April 2024,Monday,2024,4,Personal Care,Myntra,222.09,Debit Card,Myntra – Personal Care,Non-Essential,False,False,Student,400.0
+EXP00099,2024-04-22,April 2024,Monday,2024,4,Food & Mess,Swiggy,297.11,Cash,Swiggy – Food & Mess,Essential,False,False,Student,2400.0
+EXP00100,2024-04-23,April 2024,Tuesday,2024,4,Food & Mess,Swiggy,147.28,Cash,Swiggy – Food & Mess,Essential,False,False,Student,2400.0
+EXP00101,2024-04-24,April 2024,Wednesday,2024,4,Food & Mess,Local Dhaba,205.45,UPI,Local Dhaba – Food & Mess,Essential,False,False,Student,2400.0
+EXP00102,2024-04-26,April 2024,Friday,2024,4,Entertainment,Gaming,286.51,Debit Card,Gaming – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00103,2024-04-26,April 2024,Friday,2024,4,Education,Udemy,730.14,UPI,Udemy – Education,Essential,False,False,Student,1200.0
+EXP00104,2024-04-27,April 2024,Saturday,2024,4,Health & Medical,Pharmacy,313.97,UPI,Pharmacy – Health & Medical,Essential,False,True,Student,400.0
+EXP00105,2024-04-27,April 2024,Saturday,2024,4,Shopping,D-Mart,317.29,UPI,D-Mart – Shopping,Non-Essential,False,True,Student,800.0
+EXP00106,2024-04-28,April 2024,Sunday,2024,4,Shopping,Amazon,245.45,UPI,Amazon – Shopping,Non-Essential,False,True,Student,800.0
+EXP00107,2024-04-29,April 2024,Monday,2024,4,Food & Mess,Swiggy,331.88,UPI,Swiggy – Food & Mess,Essential,False,False,Student,2400.0
+EXP00108,2024-05-01,May 2024,Wednesday,2024,5,Transport,Uber,103.87,UPI,Uber – Transport,Essential,False,False,Student,960.0
+EXP00109,2024-05-02,May 2024,Thursday,2024,5,Transport,Metro,158.56,Debit Card,Metro – Transport,Essential,False,False,Student,960.0
+EXP00110,2024-05-02,May 2024,Thursday,2024,5,Transport,Uber,21.06,UPI,Uber – Transport,Essential,False,False,Student,960.0
+EXP00111,2024-05-04,May 2024,Saturday,2024,5,Shopping,Campus Store,628.56,Debit Card,Campus Store – Shopping,Non-Essential,False,True,Student,800.0
+EXP00112,2024-05-04,May 2024,Saturday,2024,5,Shopping,Amazon,396.7,UPI,Amazon – Shopping,Non-Essential,False,True,Student,800.0
+EXP00113,2024-05-04,May 2024,Saturday,2024,5,Food & Mess,Swiggy,265.07,Cash,Swiggy – Food & Mess,Essential,False,True,Student,2400.0
+EXP00114,2024-05-06,May 2024,Monday,2024,5,Food & Mess,College Canteen,186.39,UPI,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00115,2024-05-09,May 2024,Thursday,2024,5,Food & Mess,Mess,195.73,Debit Card,Mess – Food & Mess,Essential,False,False,Student,2400.0
+EXP00116,2024-05-09,May 2024,Thursday,2024,5,Food & Mess,Zomato,182.36,UPI,Zomato – Food & Mess,Essential,False,False,Student,2400.0
+EXP00117,2024-05-09,May 2024,Thursday,2024,5,Transport,Uber,178.34,UPI,Uber – Transport,Essential,False,False,Student,960.0
+EXP00118,2024-05-11,May 2024,Saturday,2024,5,Food & Mess,Zomato,113.11,UPI,Zomato – Food & Mess,Essential,False,True,Student,2400.0
+EXP00119,2024-05-11,May 2024,Saturday,2024,5,Food & Mess,College Canteen,146.11,UPI,College Canteen – Food & Mess,Essential,False,True,Student,2400.0
+EXP00120,2024-05-12,May 2024,Sunday,2024,5,Miscellaneous,Friend Transfer,61.92,UPI,Friend Transfer – Miscellaneous,Non-Essential,False,True,Student,640.0
+EXP00121,2024-05-12,May 2024,Sunday,2024,5,Education,Coursera,200.85,UPI,Coursera – Education,Essential,False,True,Student,1200.0
+EXP00122,2024-05-12,May 2024,Sunday,2024,5,Health & Medical,Pharmacy,146.01,Cash,Pharmacy – Health & Medical,Essential,False,True,Student,400.0
+EXP00123,2024-05-13,May 2024,Monday,2024,5,Health & Medical,Pharmacy,107.32,UPI,Pharmacy – Health & Medical,Essential,False,False,Student,400.0
+EXP00124,2024-05-15,May 2024,Wednesday,2024,5,Food & Mess,Local Dhaba,288.57,Debit Card,Local Dhaba – Food & Mess,Essential,False,False,Student,2400.0
+EXP00125,2024-05-15,May 2024,Wednesday,2024,5,Transport,Bus,148.7,UPI,Bus – Transport,Essential,False,False,Student,960.0
+EXP00126,2024-05-15,May 2024,Wednesday,2024,5,Miscellaneous,Post Office,123.64,Debit Card,Post Office – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00127,2024-05-16,May 2024,Thursday,2024,5,Education,Coursera,80.8,UPI,Coursera – Education,Essential,False,False,Student,1200.0
+EXP00128,2024-05-16,May 2024,Thursday,2024,5,Food & Mess,Swiggy,254.84,UPI,Swiggy – Food & Mess,Essential,False,False,Student,2400.0
+EXP00129,2024-05-17,May 2024,Friday,2024,5,Miscellaneous,Friend Transfer,134.41,Cash,Friend Transfer – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00130,2024-05-17,May 2024,Friday,2024,5,Education,Coursera,600.35,Debit Card,Coursera – Education,Essential,False,False,Student,1200.0
+EXP00131,2024-05-18,May 2024,Saturday,2024,5,Entertainment,Gaming,392.36,UPI,Gaming – Entertainment,Non-Essential,False,True,Student,640.0
+EXP00132,2024-05-19,May 2024,Sunday,2024,5,Food & Mess,Swiggy,443.95,UPI,Swiggy – Food & Mess,Essential,False,True,Student,2400.0
+EXP00133,2024-05-20,May 2024,Monday,2024,5,Food & Mess,Swiggy,205.47,Cash,Swiggy – Food & Mess,Essential,False,False,Student,2400.0
+EXP00134,2024-05-22,May 2024,Wednesday,2024,5,Transport,Uber,108.98,UPI,Uber – Transport,Essential,False,False,Student,960.0
+EXP00135,2024-05-24,May 2024,Friday,2024,5,Food & Mess,Local Dhaba,295.41,UPI,Local Dhaba – Food & Mess,Essential,False,False,Student,2400.0
+EXP00136,2024-05-26,May 2024,Sunday,2024,5,Shopping,Flipkart,192.46,Debit Card,Flipkart – Shopping,Non-Essential,False,True,Student,800.0
+EXP00137,2024-05-26,May 2024,Sunday,2024,5,Food & Mess,Swiggy,250.85,UPI,Swiggy – Food & Mess,Essential,False,True,Student,2400.0
+EXP00138,2024-05-27,May 2024,Monday,2024,5,Entertainment,PVR Cinema,162.52,Cash,PVR Cinema – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00139,2024-05-29,May 2024,Wednesday,2024,5,Food & Mess,Zomato,217.32,Cash,Zomato – Food & Mess,Essential,False,False,Student,2400.0
+EXP00140,2024-05-30,May 2024,Thursday,2024,5,Education,Coursera,531.15,Cash,Coursera – Education,Essential,False,False,Student,1200.0
+EXP00141,2024-05-30,May 2024,Thursday,2024,5,Transport,Bus,118.07,UPI,Bus – Transport,Essential,False,False,Student,960.0
+EXP00142,2024-05-30,May 2024,Thursday,2024,5,Transport,Bus,198.33,Cash,Bus – Transport,Essential,False,False,Student,960.0
+EXP00143,2024-06-01,June 2024,Saturday,2024,6,Food & Mess,Local Dhaba,292.88,Debit Card,Local Dhaba – Food & Mess,Essential,False,True,Student,2400.0
+EXP00144,2024-06-02,June 2024,Sunday,2024,6,Entertainment,Spotify,422.38,UPI,Spotify – Entertainment,Non-Essential,False,True,Student,640.0
+EXP00145,2024-06-04,June 2024,Tuesday,2024,6,Entertainment,PVR Cinema,233.25,UPI,PVR Cinema – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00146,2024-06-04,June 2024,Tuesday,2024,6,Food & Mess,Zomato,83.82,UPI,Zomato – Food & Mess,Essential,False,False,Student,2400.0
+EXP00147,2024-06-04,June 2024,Tuesday,2024,6,Food & Mess,Mess,94.72,UPI,Mess – Food & Mess,Essential,False,False,Student,2400.0
+EXP00148,2024-06-08,June 2024,Saturday,2024,6,Entertainment,PVR Cinema,200.03,UPI,PVR Cinema – Entertainment,Non-Essential,False,True,Student,640.0
+EXP00149,2024-06-08,June 2024,Saturday,2024,6,Food & Mess,Swiggy,358.21,UPI,Swiggy – Food & Mess,Essential,False,True,Student,2400.0
+EXP00150,2024-06-10,June 2024,Monday,2024,6,Food & Mess,Mess,249.95,UPI,Mess – Food & Mess,Essential,False,False,Student,2400.0
+EXP00151,2024-06-10,June 2024,Monday,2024,6,Food & Mess,Swiggy,147.01,UPI,Swiggy – Food & Mess,Essential,False,False,Student,2400.0
+EXP00152,2024-06-11,June 2024,Tuesday,2024,6,Entertainment,Gaming,243.5,UPI,Gaming – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00153,2024-06-12,June 2024,Wednesday,2024,6,Transport,Auto,183.53,UPI,Auto – Transport,Essential,False,False,Student,960.0
+EXP00154,2024-06-17,June 2024,Monday,2024,6,Miscellaneous,ATM Withdrawal,74.97,Cash,ATM Withdrawal – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00155,2024-06-17,June 2024,Monday,2024,6,Miscellaneous,ATM Withdrawal,57.4,UPI,ATM Withdrawal – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00156,2024-06-19,June 2024,Wednesday,2024,6,Food & Mess,College Canteen,126.93,UPI,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00157,2024-06-21,June 2024,Friday,2024,6,Transport,Metro,144.09,UPI,Metro – Transport,Essential,False,False,Student,960.0
+EXP00158,2024-06-22,June 2024,Saturday,2024,6,Food & Mess,Tea Stall,374.14,UPI,Tea Stall – Food & Mess,Essential,False,True,Student,2400.0
+EXP00159,2024-06-22,June 2024,Saturday,2024,6,Food & Mess,Mess,214.5,UPI,Mess – Food & Mess,Essential,False,True,Student,2400.0
+EXP00160,2024-06-23,June 2024,Sunday,2024,6,Education,Udemy,623.02,Debit Card,Udemy – Education,Essential,False,True,Student,1200.0
+EXP00161,2024-06-24,June 2024,Monday,2024,6,Food & Mess,Tea Stall,124.8,UPI,Tea Stall – Food & Mess,Essential,False,False,Student,2400.0
+EXP00162,2024-06-27,June 2024,Thursday,2024,6,Education,Stationery Shop,401.52,UPI,Stationery Shop – Education,Essential,False,False,Student,1200.0
+EXP00163,2024-06-28,June 2024,Friday,2024,6,Personal Care,BigBazaar,240.38,UPI,BigBazaar – Personal Care,Non-Essential,False,False,Student,400.0
+EXP00164,2024-06-28,June 2024,Friday,2024,6,Miscellaneous,ATM Withdrawal,131.96,UPI,ATM Withdrawal – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00165,2024-06-29,June 2024,Saturday,2024,6,Miscellaneous,Printing,292.53,Debit Card,Printing – Miscellaneous,Non-Essential,False,True,Student,640.0
+EXP00166,2024-06-30,June 2024,Sunday,2024,6,Entertainment,Spotify,332.47,UPI,Spotify – Entertainment,Non-Essential,False,True,Student,640.0
+EXP00167,2024-07-01,July 2024,Monday,2024,7,Shopping,Reliance Fresh,435.98,UPI,Reliance Fresh – Shopping,Non-Essential,False,False,Student,800.0
+EXP00168,2024-07-01,July 2024,Monday,2024,7,Food & Mess,Swiggy,238.04,Cash,Swiggy – Food & Mess,Essential,False,False,Student,2400.0
+EXP00169,2024-07-01,July 2024,Monday,2024,7,Miscellaneous,Printing,104.6,UPI,Printing – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00170,2024-07-07,July 2024,Sunday,2024,7,Food & Mess,Swiggy,477.8,UPI,Swiggy – Food & Mess,Essential,False,True,Student,2400.0
+EXP00171,2024-07-09,July 2024,Tuesday,2024,7,Food & Mess,Swiggy,148.15,UPI,Swiggy – Food & Mess,Essential,False,False,Student,2400.0
+EXP00172,2024-07-12,July 2024,Friday,2024,7,Food & Mess,College Canteen,314.73,UPI,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00173,2024-07-12,July 2024,Friday,2024,7,Food & Mess,Tea Stall,177.68,Cash,Tea Stall – Food & Mess,Essential,False,False,Student,2400.0
+EXP00174,2024-07-12,July 2024,Friday,2024,7,Education,Udemy,88.71,UPI,Udemy – Education,Essential,False,False,Student,1200.0
+EXP00175,2024-07-13,July 2024,Saturday,2024,7,Miscellaneous,Friend Transfer,136.36,UPI,Friend Transfer – Miscellaneous,Non-Essential,False,True,Student,640.0
+EXP00176,2024-07-15,July 2024,Monday,2024,7,Shopping,Reliance Fresh,189.84,UPI,Reliance Fresh – Shopping,Non-Essential,False,False,Student,800.0
+EXP00177,2024-07-15,July 2024,Monday,2024,7,Food & Mess,Swiggy,347.91,Debit Card,Swiggy – Food & Mess,Essential,False,False,Student,2400.0
+EXP00178,2024-07-15,July 2024,Monday,2024,7,Miscellaneous,Printing,136.59,UPI,Printing – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00179,2024-07-16,July 2024,Tuesday,2024,7,Education,Stationery Shop,255.07,Cash,Stationery Shop – Education,Essential,False,False,Student,1200.0
+EXP00180,2024-07-17,July 2024,Wednesday,2024,7,Food & Mess,Local Dhaba,228.84,UPI,Local Dhaba – Food & Mess,Essential,False,False,Student,2400.0
+EXP00181,2024-07-18,July 2024,Thursday,2024,7,Education,Coursera,709.49,Debit Card,Coursera – Education,Essential,False,False,Student,1200.0
+EXP00182,2024-07-18,July 2024,Thursday,2024,7,Health & Medical,Gym,349.04,UPI,Gym – Health & Medical,Essential,False,False,Student,400.0
+EXP00183,2024-07-20,July 2024,Saturday,2024,7,Food & Mess,Mess,357.6,UPI,Mess – Food & Mess,Essential,False,True,Student,2400.0
+EXP00184,2024-07-20,July 2024,Saturday,2024,7,Education,Stationery Shop,509.54,Cash,Stationery Shop – Education,Essential,False,True,Student,1200.0
+EXP00185,2024-07-20,July 2024,Saturday,2024,7,Education,Library Fine,342.45,Cash,Library Fine – Education,Essential,False,True,Student,1200.0
+EXP00186,2024-07-21,July 2024,Sunday,2024,7,Transport,Uber,220.09,UPI,Uber – Transport,Essential,False,True,Student,960.0
+EXP00187,2024-07-21,July 2024,Sunday,2024,7,Shopping,Amazon,520.75,Cash,Amazon – Shopping,Non-Essential,False,True,Student,800.0
+EXP00188,2024-07-22,July 2024,Monday,2024,7,Education,Library Fine,77.76,UPI,Library Fine – Education,Essential,False,False,Student,1200.0
+EXP00189,2024-07-24,July 2024,Wednesday,2024,7,Personal Care,Nykaa,243.99,UPI,Nykaa – Personal Care,Non-Essential,False,False,Student,400.0
+EXP00190,2024-07-24,July 2024,Wednesday,2024,7,Transport,Metro,38.07,Cash,Metro – Transport,Essential,False,False,Student,960.0
+EXP00191,2024-07-24,July 2024,Wednesday,2024,7,Education,Stationery Shop,392.7,Cash,Stationery Shop – Education,Essential,False,False,Student,1200.0
+EXP00192,2024-07-25,July 2024,Thursday,2024,7,Transport,Ola,144.69,Cash,Ola – Transport,Essential,False,False,Student,960.0
+EXP00193,2024-07-27,July 2024,Saturday,2024,7,Transport,Metro,209.68,Debit Card,Metro – Transport,Essential,False,True,Student,960.0
+EXP00194,2024-07-27,July 2024,Saturday,2024,7,Entertainment,Netflix,128.3,UPI,Netflix – Entertainment,Non-Essential,False,True,Student,640.0
+EXP00195,2024-07-29,July 2024,Monday,2024,7,Shopping,Flipkart,274.65,Cash,Flipkart – Shopping,Non-Essential,False,False,Student,800.0
+EXP00196,2024-07-30,July 2024,Tuesday,2024,7,Education,Amazon Books,730.63,UPI,Amazon Books – Education,Essential,False,False,Student,1200.0
+EXP00197,2024-07-31,July 2024,Wednesday,2024,7,Food & Mess,Local Dhaba,204.61,UPI,Local Dhaba – Food & Mess,Essential,False,False,Student,2400.0
+EXP00198,2024-08-03,August 2024,Saturday,2024,8,Entertainment,BookMyShow,139.22,UPI,BookMyShow – Entertainment,Non-Essential,False,True,Student,640.0
+EXP00199,2024-08-03,August 2024,Saturday,2024,8,Shopping,Reliance Fresh,153.31,Cash,Reliance Fresh – Shopping,Non-Essential,False,True,Student,800.0
+EXP00200,2024-08-05,August 2024,Monday,2024,8,Entertainment,BookMyShow,154.08,Cash,BookMyShow – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00201,2024-08-06,August 2024,Tuesday,2024,8,Personal Care,Myntra,185.52,UPI,Myntra – Personal Care,Non-Essential,False,False,Student,400.0
+EXP00202,2024-08-06,August 2024,Tuesday,2024,8,Miscellaneous,Post Office,197.78,UPI,Post Office – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00203,2024-08-08,August 2024,Thursday,2024,8,Shopping,Reliance Fresh,255.58,UPI,Reliance Fresh – Shopping,Non-Essential,False,False,Student,800.0
+EXP00204,2024-08-09,August 2024,Friday,2024,8,Transport,Ola,84.61,UPI,Ola – Transport,Essential,False,False,Student,960.0
+EXP00205,2024-08-09,August 2024,Friday,2024,8,Food & Mess,College Canteen,304.11,UPI,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00206,2024-08-09,August 2024,Friday,2024,8,Education,Amazon Books,564.35,Cash,Amazon Books – Education,Essential,False,False,Student,1200.0
+EXP00207,2024-08-09,August 2024,Friday,2024,8,Personal Care,Nykaa,199.03,Cash,Nykaa – Personal Care,Non-Essential,False,False,Student,400.0
+EXP00208,2024-08-11,August 2024,Sunday,2024,8,Health & Medical,Apollo Clinic,185.47,UPI,Apollo Clinic – Health & Medical,Essential,False,True,Student,400.0
+EXP00209,2024-08-11,August 2024,Sunday,2024,8,Entertainment,Netflix,295.72,Cash,Netflix – Entertainment,Non-Essential,False,True,Student,640.0
+EXP00210,2024-08-12,August 2024,Monday,2024,8,Entertainment,Spotify,273.92,Cash,Spotify – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00211,2024-08-13,August 2024,Tuesday,2024,8,Health & Medical,Apollo Clinic,61.68,UPI,Apollo Clinic – Health & Medical,Essential,False,False,Student,400.0
+EXP00212,2024-08-14,August 2024,Wednesday,2024,8,Food & Mess,Mess,159.68,Cash,Mess – Food & Mess,Essential,False,False,Student,2400.0
+EXP00213,2024-08-17,August 2024,Saturday,2024,8,Food & Mess,Local Dhaba,424.09,UPI,Local Dhaba – Food & Mess,Essential,False,True,Student,2400.0
+EXP00214,2024-08-17,August 2024,Saturday,2024,8,Personal Care,Myntra,259.91,Cash,Myntra – Personal Care,Non-Essential,False,True,Student,400.0
+EXP00215,2024-08-18,August 2024,Sunday,2024,8,Miscellaneous,Post Office,105.9,Cash,Post Office – Miscellaneous,Non-Essential,False,True,Student,640.0
+EXP00216,2024-08-18,August 2024,Sunday,2024,8,Miscellaneous,Post Office,67.4,Debit Card,Post Office – Miscellaneous,Non-Essential,False,True,Student,640.0
+EXP00217,2024-08-19,August 2024,Monday,2024,8,Miscellaneous,Post Office,164.83,UPI,Post Office – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00218,2024-08-20,August 2024,Tuesday,2024,8,Food & Mess,Tea Stall,224.87,UPI,Tea Stall – Food & Mess,Essential,False,False,Student,2400.0
+EXP00219,2024-08-21,August 2024,Wednesday,2024,8,Shopping,D-Mart,167.97,UPI,D-Mart – Shopping,Non-Essential,False,False,Student,800.0
+EXP00220,2024-08-22,August 2024,Thursday,2024,8,Personal Care,BigBazaar,110.44,UPI,BigBazaar – Personal Care,Non-Essential,False,False,Student,400.0
+EXP00221,2024-08-22,August 2024,Thursday,2024,8,Food & Mess,Local Dhaba,143.13,UPI,Local Dhaba – Food & Mess,Essential,False,False,Student,2400.0
+EXP00222,2024-08-22,August 2024,Thursday,2024,8,Transport,Uber,129.81,Cash,Uber – Transport,Essential,False,False,Student,960.0
+EXP00223,2024-08-23,August 2024,Friday,2024,8,Food & Mess,College Canteen,90.05,Debit Card,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00224,2024-08-23,August 2024,Friday,2024,8,Food & Mess,Swiggy,319.56,UPI,Swiggy – Food & Mess,Essential,False,False,Student,2400.0
+EXP00225,2024-08-24,August 2024,Saturday,2024,8,Transport,Auto,263.16,UPI,Auto – Transport,Essential,False,True,Student,960.0
+EXP00226,2024-08-24,August 2024,Saturday,2024,8,Shopping,Reliance Fresh,151.33,UPI,Reliance Fresh – Shopping,Non-Essential,False,True,Student,800.0
+EXP00227,2024-08-25,August 2024,Sunday,2024,8,Education,Coursera,1100.27,UPI,Coursera – Education,Essential,False,True,Student,1200.0
+EXP00228,2024-08-25,August 2024,Sunday,2024,8,Entertainment,Netflix,343.62,Cash,Netflix – Entertainment,Non-Essential,False,True,Student,640.0
+EXP00229,2024-08-28,August 2024,Wednesday,2024,8,Miscellaneous,Friend Transfer,241.36,UPI,Friend Transfer – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00230,2024-08-28,August 2024,Wednesday,2024,8,Entertainment,Netflix,211.17,Cash,Netflix – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00231,2024-08-28,August 2024,Wednesday,2024,8,Education,Udemy,917.91,UPI,Udemy – Education,Essential,False,False,Student,1200.0
+EXP00232,2024-08-31,August 2024,Saturday,2024,8,Miscellaneous,Friend Transfer,241.92,UPI,Friend Transfer – Miscellaneous,Non-Essential,False,True,Student,640.0
+EXP00233,2024-09-01,September 2024,Sunday,2024,9,Subscriptions,YouTube Premium,267.3,UPI,YouTube Premium – Subscriptions,Non-Essential,True,True,Student,560.0
+EXP00234,2024-09-02,September 2024,Monday,2024,9,Food & Mess,Tea Stall,147.68,UPI,Tea Stall – Food & Mess,Essential,False,False,Student,2400.0
+EXP00235,2024-09-02,September 2024,Monday,2024,9,Transport,Metro,161.92,UPI,Metro – Transport,Essential,False,False,Student,960.0
+EXP00236,2024-09-03,September 2024,Tuesday,2024,9,Food & Mess,Local Dhaba,94.15,Cash,Local Dhaba – Food & Mess,Essential,False,False,Student,2400.0
+EXP00237,2024-09-03,September 2024,Tuesday,2024,9,Food & Mess,Zomato,97.16,UPI,Zomato – Food & Mess,Essential,False,False,Student,2400.0
+EXP00238,2024-09-04,September 2024,Wednesday,2024,9,Transport,Uber,135.8,UPI,Uber – Transport,Essential,False,False,Student,960.0
+EXP00239,2024-09-04,September 2024,Wednesday,2024,9,Education,Library Fine,131.79,UPI,Library Fine – Education,Essential,False,False,Student,1200.0
+EXP00240,2024-09-04,September 2024,Wednesday,2024,9,Food & Mess,Local Dhaba,291.47,Debit Card,Local Dhaba – Food & Mess,Essential,False,False,Student,2400.0
+EXP00241,2024-09-05,September 2024,Thursday,2024,9,Entertainment,Gaming,178.06,UPI,Gaming – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00242,2024-09-05,September 2024,Thursday,2024,9,Food & Mess,College Canteen,272.35,UPI,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00243,2024-09-05,September 2024,Thursday,2024,9,Transport,Auto,46.7,UPI,Auto – Transport,Essential,False,False,Student,960.0
+EXP00244,2024-09-07,September 2024,Saturday,2024,9,Education,Amazon Books,523.84,UPI,Amazon Books – Education,Essential,False,True,Student,1200.0
+EXP00245,2024-09-09,September 2024,Monday,2024,9,Shopping,Amazon,146.76,UPI,Amazon – Shopping,Non-Essential,False,False,Student,800.0
+EXP00246,2024-09-10,September 2024,Tuesday,2024,9,Shopping,Flipkart,263.42,UPI,Flipkart – Shopping,Non-Essential,False,False,Student,800.0
+EXP00247,2024-09-10,September 2024,Tuesday,2024,9,Transport,Metro,168.94,UPI,Metro – Transport,Essential,False,False,Student,960.0
+EXP00248,2024-09-10,September 2024,Tuesday,2024,9,Transport,Bus,76.25,UPI,Bus – Transport,Essential,False,False,Student,960.0
+EXP00249,2024-09-11,September 2024,Wednesday,2024,9,Food & Mess,Mess,106.07,Cash,Mess – Food & Mess,Essential,False,False,Student,2400.0
+EXP00250,2024-09-13,September 2024,Friday,2024,9,Food & Mess,Zomato,210.19,Cash,Zomato – Food & Mess,Essential,False,False,Student,2400.0
+EXP00251,2024-09-13,September 2024,Friday,2024,9,Shopping,Reliance Fresh,234.86,Debit Card,Reliance Fresh – Shopping,Non-Essential,False,False,Student,800.0
+EXP00252,2024-09-13,September 2024,Friday,2024,9,Education,Coursera,489.85,UPI,Coursera – Education,Essential,False,False,Student,1200.0
+EXP00253,2024-09-13,September 2024,Friday,2024,9,Miscellaneous,Friend Transfer,128.07,UPI,Friend Transfer – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00254,2024-09-14,September 2024,Saturday,2024,9,Entertainment,Gaming,356.57,Debit Card,Gaming – Entertainment,Non-Essential,False,True,Student,640.0
+EXP00255,2024-09-15,September 2024,Sunday,2024,9,Entertainment,Spotify,226.02,Debit Card,Spotify – Entertainment,Non-Essential,False,True,Student,640.0
+EXP00256,2024-09-16,September 2024,Monday,2024,9,Food & Mess,Zomato,153.78,Cash,Zomato – Food & Mess,Essential,False,False,Student,2400.0
+EXP00257,2024-09-16,September 2024,Monday,2024,9,Transport,Uber,52.65,UPI,Uber – Transport,Essential,False,False,Student,960.0
+EXP00258,2024-09-17,September 2024,Tuesday,2024,9,Food & Mess,College Canteen,280.06,Debit Card,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00259,2024-09-17,September 2024,Tuesday,2024,9,Shopping,D-Mart,146.81,UPI,D-Mart – Shopping,Non-Essential,False,False,Student,800.0
+EXP00260,2024-09-19,September 2024,Thursday,2024,9,Entertainment,Gaming,268.5,UPI,Gaming – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00261,2024-09-19,September 2024,Thursday,2024,9,Food & Mess,Local Dhaba,164.14,UPI,Local Dhaba – Food & Mess,Essential,False,False,Student,2400.0
+EXP00262,2024-09-20,September 2024,Friday,2024,9,Food & Mess,Swiggy,102.03,UPI,Swiggy – Food & Mess,Essential,False,False,Student,2400.0
+EXP00263,2024-09-20,September 2024,Friday,2024,9,Education,Library Fine,381.53,UPI,Library Fine – Education,Essential,False,False,Student,1200.0
+EXP00264,2024-09-21,September 2024,Saturday,2024,9,Food & Mess,Swiggy,237.9,Cash,Swiggy – Food & Mess,Essential,False,True,Student,2400.0
+EXP00265,2024-09-21,September 2024,Saturday,2024,9,Education,Amazon Books,334.25,Debit Card,Amazon Books – Education,Essential,False,True,Student,1200.0
+EXP00266,2024-09-24,September 2024,Tuesday,2024,9,Food & Mess,Mess,161.38,UPI,Mess – Food & Mess,Essential,False,False,Student,2400.0
+EXP00267,2024-09-24,September 2024,Tuesday,2024,9,Health & Medical,Yoga Class,151.31,UPI,Yoga Class – Health & Medical,Essential,False,False,Student,400.0
+EXP00268,2024-09-28,September 2024,Saturday,2024,9,Shopping,D-Mart,200.49,UPI,D-Mart – Shopping,Non-Essential,False,True,Student,800.0
+EXP00269,2024-09-29,September 2024,Sunday,2024,9,Food & Mess,Zomato,385.47,Debit Card,Zomato – Food & Mess,Essential,False,True,Student,2400.0
+EXP00270,2024-09-30,September 2024,Monday,2024,9,Entertainment,PVR Cinema,229.53,UPI,PVR Cinema – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00271,2024-10-01,October 2024,Tuesday,2024,10,Education,Stationery Shop,567.21,UPI,Stationery Shop – Education,Essential,False,False,Student,1200.0
+EXP00272,2024-10-01,October 2024,Tuesday,2024,10,Transport,Auto,193.92,UPI,Auto – Transport,Essential,False,False,Student,960.0
+EXP00273,2024-10-02,October 2024,Wednesday,2024,10,Entertainment,Spotify,171.47,UPI,Spotify – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00274,2024-10-02,October 2024,Wednesday,2024,10,Shopping,Flipkart,149.71,Cash,Flipkart – Shopping,Non-Essential,False,False,Student,800.0
+EXP00275,2024-10-03,October 2024,Thursday,2024,10,Education,Coursera,135.52,UPI,Coursera – Education,Essential,False,False,Student,1200.0
+EXP00276,2024-10-03,October 2024,Thursday,2024,10,Transport,Bus,192.48,Cash,Bus – Transport,Essential,False,False,Student,960.0
+EXP00277,2024-10-04,October 2024,Friday,2024,10,Food & Mess,Local Dhaba,119.54,UPI,Local Dhaba – Food & Mess,Essential,False,False,Student,2400.0
+EXP00278,2024-10-04,October 2024,Friday,2024,10,Food & Mess,Tea Stall,284.97,UPI,Tea Stall – Food & Mess,Essential,False,False,Student,2400.0
+EXP00279,2024-10-06,October 2024,Sunday,2024,10,Education,Library Fine,864.6,UPI,Library Fine – Education,Essential,False,True,Student,1200.0
+EXP00280,2024-10-12,October 2024,Saturday,2024,10,Entertainment,Spotify,364.31,Debit Card,Spotify – Entertainment,Non-Essential,False,True,Student,640.0
+EXP00281,2024-10-13,October 2024,Sunday,2024,10,Food & Mess,Zomato,125.7,UPI,Zomato – Food & Mess,Essential,False,True,Student,2400.0
+EXP00282,2024-10-14,October 2024,Monday,2024,10,Entertainment,BookMyShow,125.02,UPI,BookMyShow – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00283,2024-10-23,October 2024,Wednesday,2024,10,Education,Amazon Books,92.67,Cash,Amazon Books – Education,Essential,False,False,Student,1200.0
+EXP00284,2024-10-24,October 2024,Thursday,2024,10,Entertainment,Gaming,293.89,UPI,Gaming – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00285,2024-10-25,October 2024,Friday,2024,10,Education,Amazon Books,397.03,UPI,Amazon Books – Education,Essential,False,False,Student,1200.0
+EXP00286,2024-10-26,October 2024,Saturday,2024,10,Education,Stationery Shop,894.49,UPI,Stationery Shop – Education,Essential,False,True,Student,1200.0
+EXP00287,2024-10-26,October 2024,Saturday,2024,10,Education,Coursera,983.57,Cash,Coursera – Education,Essential,False,True,Student,1200.0
+EXP00288,2024-10-27,October 2024,Sunday,2024,10,Miscellaneous,Post Office,47.79,UPI,Post Office – Miscellaneous,Non-Essential,False,True,Student,640.0
+EXP00289,2024-10-27,October 2024,Sunday,2024,10,Miscellaneous,Printing,153.65,UPI,Printing – Miscellaneous,Non-Essential,False,True,Student,640.0
+EXP00290,2024-10-29,October 2024,Tuesday,2024,10,Transport,Ola,196.98,UPI,Ola – Transport,Essential,False,False,Student,960.0
+EXP00291,2024-10-29,October 2024,Tuesday,2024,10,Food & Mess,Tea Stall,130.39,UPI,Tea Stall – Food & Mess,Essential,False,False,Student,2400.0
+EXP00292,2024-11-01,November 2024,Friday,2024,11,Food & Mess,Zomato,102.01,Cash,Zomato – Food & Mess,Essential,False,False,Student,2400.0
+EXP00293,2024-11-02,November 2024,Saturday,2024,11,Transport,Metro,188.47,UPI,Metro – Transport,Essential,False,True,Student,960.0
+EXP00294,2024-11-02,November 2024,Saturday,2024,11,Transport,Auto,124.38,Cash,Auto – Transport,Essential,False,True,Student,960.0
+EXP00295,2024-11-04,November 2024,Monday,2024,11,Food & Mess,College Canteen,261.02,UPI,College Canteen – Food & Mess,Essential,False,False,Student,2400.0
+EXP00296,2024-11-04,November 2024,Monday,2024,11,Transport,Uber,52.45,UPI,Uber – Transport,Essential,False,False,Student,960.0
+EXP00297,2024-11-05,November 2024,Tuesday,2024,11,Food & Mess,Zomato,349.99,UPI,Zomato – Food & Mess,Essential,False,False,Student,2400.0
+EXP00298,2024-11-09,November 2024,Saturday,2024,11,Health & Medical,Gym,497.51,UPI,Gym – Health & Medical,Essential,False,True,Student,400.0
+EXP00299,2024-11-14,November 2024,Thursday,2024,11,Food & Mess,Mess,304.46,Cash,Mess – Food & Mess,Essential,False,False,Student,2400.0
+EXP00300,2024-11-14,November 2024,Thursday,2024,11,Shopping,Amazon,69.66,UPI,Amazon – Shopping,Non-Essential,False,False,Student,800.0
+EXP00301,2024-11-14,November 2024,Thursday,2024,11,Personal Care,BigBazaar,173.61,UPI,BigBazaar – Personal Care,Non-Essential,False,False,Student,400.0
+EXP00302,2024-11-15,November 2024,Friday,2024,11,Miscellaneous,Post Office,129.91,Cash,Post Office – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00303,2024-11-16,November 2024,Saturday,2024,11,Food & Mess,Mess,214.88,Cash,Mess – Food & Mess,Essential,False,True,Student,2400.0
+EXP00304,2024-11-17,November 2024,Sunday,2024,11,Transport,Ola,284.53,UPI,Ola – Transport,Essential,False,True,Student,960.0
+EXP00305,2024-11-20,November 2024,Wednesday,2024,11,Health & Medical,Apollo Clinic,226.02,UPI,Apollo Clinic – Health & Medical,Essential,False,False,Student,400.0
+EXP00306,2024-11-22,November 2024,Friday,2024,11,Food & Mess,Zomato,147.5,Cash,Zomato – Food & Mess,Essential,False,False,Student,2400.0
+EXP00307,2024-11-22,November 2024,Friday,2024,11,Education,Amazon Books,126.94,Cash,Amazon Books – Education,Essential,False,False,Student,1200.0
+EXP00308,2024-11-30,November 2024,Saturday,2024,11,Food & Mess,Swiggy,443.06,UPI,Swiggy – Food & Mess,Essential,False,True,Student,2400.0
+EXP00309,2024-12-01,December 2024,Sunday,2024,12,Food & Mess,College Canteen,464.87,Debit Card,College Canteen – Food & Mess,Essential,False,True,Student,2400.0
+EXP00310,2024-12-02,December 2024,Monday,2024,12,Transport,Uber,91.36,UPI,Uber – Transport,Essential,False,False,Student,960.0
+EXP00311,2024-12-03,December 2024,Tuesday,2024,12,Miscellaneous,ATM Withdrawal,87.48,UPI,ATM Withdrawal – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00312,2024-12-04,December 2024,Wednesday,2024,12,Health & Medical,Yoga Class,98.16,UPI,Yoga Class – Health & Medical,Essential,False,False,Student,400.0
+EXP00313,2024-12-06,December 2024,Friday,2024,12,Shopping,Reliance Fresh,112.46,Cash,Reliance Fresh – Shopping,Non-Essential,False,False,Student,800.0
+EXP00314,2024-12-06,December 2024,Friday,2024,12,Entertainment,Netflix,274.58,UPI,Netflix – Entertainment,Non-Essential,False,False,Student,640.0
+EXP00315,2024-12-08,December 2024,Sunday,2024,12,Shopping,D-Mart,329.04,UPI,D-Mart – Shopping,Non-Essential,False,True,Student,800.0
+EXP00316,2024-12-10,December 2024,Tuesday,2024,12,Food & Mess,Local Dhaba,144.38,Cash,Local Dhaba – Food & Mess,Essential,False,False,Student,2400.0
+EXP00317,2024-12-13,December 2024,Friday,2024,12,Education,Library Fine,133.14,Debit Card,Library Fine – Education,Essential,False,False,Student,1200.0
+EXP00318,2024-12-14,December 2024,Saturday,2024,12,Education,Coursera,696.89,Cash,Coursera – Education,Essential,False,True,Student,1200.0
+EXP00319,2024-12-15,December 2024,Sunday,2024,12,Education,Amazon Books,611.4,UPI,Amazon Books – Education,Essential,False,True,Student,1200.0
+EXP00320,2024-12-17,December 2024,Tuesday,2024,12,Education,Library Fine,320.45,Debit Card,Library Fine – Education,Essential,False,False,Student,1200.0
+EXP00321,2024-12-19,December 2024,Thursday,2024,12,Education,Stationery Shop,791.25,UPI,Stationery Shop – Education,Essential,False,False,Student,1200.0
+EXP00322,2024-12-20,December 2024,Friday,2024,12,Personal Care,Nykaa,58.71,UPI,Nykaa – Personal Care,Non-Essential,False,False,Student,400.0
+EXP00323,2024-12-21,December 2024,Saturday,2024,12,Food & Mess,Tea Stall,119.45,UPI,Tea Stall – Food & Mess,Essential,False,True,Student,2400.0
+EXP00324,2024-12-21,December 2024,Saturday,2024,12,Shopping,Amazon,128.81,Cash,Amazon – Shopping,Non-Essential,False,True,Student,800.0
+EXP00325,2024-12-22,December 2024,Sunday,2024,12,Food & Mess,Tea Stall,324.17,UPI,Tea Stall – Food & Mess,Essential,False,True,Student,2400.0
+EXP00326,2024-12-23,December 2024,Monday,2024,12,Education,Udemy,571.54,Cash,Udemy – Education,Essential,False,False,Student,1200.0
+EXP00327,2024-12-24,December 2024,Tuesday,2024,12,Food & Mess,Zomato,289.57,UPI,Zomato – Food & Mess,Essential,False,False,Student,2400.0
+EXP00328,2024-12-24,December 2024,Tuesday,2024,12,Food & Mess,Zomato,293.6,Debit Card,Zomato – Food & Mess,Essential,False,False,Student,2400.0
+EXP00329,2024-12-25,December 2024,Wednesday,2024,12,Miscellaneous,Post Office,112.77,Debit Card,Post Office – Miscellaneous,Non-Essential,False,False,Student,640.0
+EXP00330,2024-12-25,December 2024,Wednesday,2024,12,Food & Mess,Zomato,283.39,UPI,Zomato – Food & Mess,Essential,False,False,Student,2400.0
+EXP00331,2024-12-27,December 2024,Friday,2024,12,Shopping,Reliance Fresh,172.95,Cash,Reliance Fresh – Shopping,Non-Essential,False,False,Student,800.0
+EXP00332,2024-12-27,December 2024,Friday,2024,12,Personal Care,Myntra,198.66,Debit Card,Myntra – Personal Care,Non-Essential,False,False,Student,400.0
+EXP00333,2024-12-28,December 2024,Saturday,2024,12,Transport,Ola,86.65,Cash,Ola – Transport,Essential,False,True,Student,960.0
+EXP00334,2024-12-31,December 2024,Tuesday,2024,12,Entertainment,PVR Cinema,304.73,UPI,PVR Cinema – Entertainment,Non-Essential,False,False,Student,640.0
